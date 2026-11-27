@@ -11,7 +11,15 @@ export function Breadcrumbs({ trail }: { trail: { name: string; path: string }[]
         <ol className="flex flex-wrap gap-2">
           {all.map((t, i) => (
             <li key={t.path} className="flex gap-2">
-              {i < all.length - 1 ? <Link href={t.path} className="nav-link">{t.name}</Link> : <span aria-current="page" className="text-muted">{t.name}</span>}
+              {i < all.length - 1 ? (
+                <Link href={t.path} className="nav-link">
+                  {t.name}
+                </Link>
+              ) : (
+                <span aria-current="page" className="text-muted">
+                  {t.name}
+                </span>
+              )}
               {i < all.length - 1 && <span aria-hidden="true">/</span>}
             </li>
           ))}

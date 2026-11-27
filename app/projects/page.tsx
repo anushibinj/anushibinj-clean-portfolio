@@ -15,7 +15,7 @@ export default function Projects() {
     <section className="section">
       <div className="container-x">
         <Breadcrumbs trail={[{ name: 'Projects', path: '/projects/' }]} />
-        <p className="overline">Projects</p>
+        <p className="eyebrow">Projects</p>
         <h1 className="!text-[clamp(36px,5vw,64px)]">Projects</h1>
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {projects.map((p) => (

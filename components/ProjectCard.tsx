@@ -8,7 +8,9 @@ export function ProjectCard({ p }: { p: Project }) {
       <p className="mt-3">{p.summary}</p>
       <ul className="mt-6 flex flex-wrap gap-2" aria-label="Tech stack">
         {p.stack.map((s) => (
-          <li key={s} className="pill">{s}</li>
+          <li key={s} className="pill">
+            {s}
+          </li>
         ))}
       </ul>
     </Link>

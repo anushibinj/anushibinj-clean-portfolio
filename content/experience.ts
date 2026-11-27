@@ -47,7 +47,9 @@ export const experience: Role[] = [
     title: 'Engineering Intern',
     company: 'OpenText',
     period: 'Oct 2016 – Mar 2017',
-    points: ['Worked on product integration, adding support for a new database on an existing product.'],
+    points: [
+      'Worked on product integration, adding support for a new database on an existing product.',
+    ],
   },
 ];
 

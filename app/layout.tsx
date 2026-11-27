@@ -9,11 +9,19 @@ import { JsonLd } from '@/components/JsonLd';
 import { site } from '@/content/site';
 import { ogImage } from '@/lib/seo';
 
-const dmSans = DM_Sans({ subsets: ['latin'], weight: ['400', '500'], display: 'swap', variable: '--font-dm-sans' });
+const dmSans = DM_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500'],
+  display: 'swap',
+  variable: '--font-dm-sans',
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} | ${site.jobTitle}, ${site.location.city}`, template: `%s | ${site.name}` },
+  title: {
+    default: `${site.name} | ${site.jobTitle}, ${site.location.city}`,
+    template: `%s | ${site.name}`,
+  },
   description: site.shortBio,
   keywords: site.keywords,
   authors: [{ name: site.name, url: site.url }],
@@ -43,7 +51,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             inLanguage: 'en',
           }}
         />
-        <a href="#main" className="skip-link">Skip to content</a>
+        <a href="#main" className="skip-link">
+          Skip to content
+        </a>
         <Header />
         <main id="main">{children}</main>
         <Footer />

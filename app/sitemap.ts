@@ -10,6 +10,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...['/', '/about/', '/projects/', '/blog/', '/contact/'].map((p) => ({ url: at(p) })),
     ...projects.filter((p) => !p.placeholder).map((p) => ({ url: at(`/projects/${p.slug}/`) })),
-    ...posts.filter((p) => !p.placeholder).map((p) => ({ url: at(`/blog/${p.slug}/`), lastModified: p.date })),
+    ...posts
+      .filter((p) => !p.placeholder)
+      .map((p) => ({ url: at(`/blog/${p.slug}/`), lastModified: p.date })),
   ];
 }

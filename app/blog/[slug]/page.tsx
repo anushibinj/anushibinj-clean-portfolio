@@ -11,13 +11,21 @@ export const dynamicParams = false;
 export const generateStaticParams = () => posts.map((p) => ({ slug: p.slug }));
 
 export async function generateMetadata({ params }: Props) {
-  const p = posts.find((x) => x.slug === (await params).slug);
+  const { slug } = await params;
+  const p = posts.find((x) => x.slug === slug);
   if (!p) return {};
-  return pageMetadata({ title: p.title, description: p.description, path: `/blog/${p.slug}/`, type: 'article', noindex: p.placeholder });
+  return pageMetadata({
+    title: p.title,
+    description: p.description,
+    path: `/blog/${p.slug}/`,
+    type: 'article',
+    noindex: p.placeholder,
+  });
 }
 
 export default async function PostPage({ params }: Props) {
-  const p = posts.find((x) => x.slug === (await params).slug);
+  const { slug } = await params;
+  const p = posts.find((x) => x.slug === slug);
   if (!p) notFound();
   return (
     <article className="section">
@@ -34,8 +42,15 @@ export default async function PostPage({ params }: Props) {
         }}
       />
       <div className="container-x max-w-3xl">
-        <Breadcrumbs trail={[{ name: 'Blog', path: '/blog/' }, { name: p.title, path: `/blog/${p.slug}/` }]} />
-        <time dateTime={p.date} className="overline block">{p.date}</time>
+        <Breadcrumbs
+          trail={[
+            { name: 'Blog', path: '/blog/' },
+            { name: p.title, path: `/blog/${p.slug}/` },
+          ]}
+        />
+        <time dateTime={p.date} className="eyebrow block">
+          {p.date}
+        </time>
         <h1 className="!text-[clamp(32px,5vw,56px)]">{p.title}</h1>
         <div className="mt-10 space-y-5">
           {p.body.map((b) => (

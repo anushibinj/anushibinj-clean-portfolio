@@ -24,7 +24,12 @@ const person = {
   url: site.url,
   image: abs('/og.png'),
   worksFor: { '@type': 'Organization', name: site.company.name, url: site.company.url },
-  address: { '@type': 'PostalAddress', addressLocality: site.location.city, addressRegion: site.location.region, addressCountry: site.location.country },
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: site.location.city,
+    addressRegion: site.location.region,
+    addressCountry: site.location.country,
+  },
   alumniOf: education.map((e) => ({ '@type': 'CollegeOrUniversity', name: e.school })),
   sameAs,
   knowsAbout: skills.flatMap((g) => g.items),
@@ -37,7 +42,7 @@ export default function Home() {
       <section className="section">
         <div className="container-x grid items-center gap-12 md:grid-cols-[1.4fr_1fr]">
           <div>
-            <p className="overline hero-1">
+            <p className="eyebrow hero-1">
               {site.jobTitle} · {site.company.name} · {site.location.label}
             </p>
             <h1 className="hero-1">{site.name}</h1>
@@ -46,7 +51,9 @@ export default function Home() {
               <Link href="/contact/" className="btn btn-primary">
                 Contact me <ArrowRight />
               </Link>
-              <Link href="/projects/" className="btn">View projects</Link>
+              <Link href="/projects/" className="btn">
+                View projects
+              </Link>
             </div>
           </div>
           <Image
@@ -62,16 +69,18 @@ export default function Home() {
 
       <section className="section bg-subtle">
         <div className="container-x reveal max-w-3xl">
-          <p className="overline">About</p>
+          <p className="eyebrow">About</p>
           <h2>10+ years building enterprise software</h2>
           <p className="mt-6">{site.shortBio}</p>
-          <Link href="/about/" className="btn mt-8">Read more about me</Link>
+          <Link href="/about/" className="btn mt-8">
+            Read more about me
+          </Link>
         </div>
       </section>
 
       <section className="section">
         <div className="container-x">
-          <p className="overline">Projects</p>
+          <p className="eyebrow">Projects</p>
           <h2 className="mb-12">Selected work</h2>
           <div className="grid gap-6 md:grid-cols-3">
             {projects.map((p) => (
@@ -83,11 +92,13 @@ export default function Home() {
 
       <section className="section bg-subtle">
         <div className="container-x">
-          <p className="overline">Skills</p>
+          <p className="eyebrow">Skills</p>
           <h2 className="mb-10">Technologies I work with</h2>
           <ul className="flex flex-wrap gap-3">
             {featuredSkills.map((s) => (
-              <li key={s} className="pill bg-bg !px-4 !py-1.5">{s}</li>
+              <li key={s} className="pill bg-bg !px-4 !py-1.5">
+                {s}
+              </li>
             ))}
           </ul>
         </div>
@@ -95,7 +106,7 @@ export default function Home() {
 
       <section className="section">
         <div className="container-x reveal max-w-3xl">
-          <p className="overline">Contact</p>
+          <p className="eyebrow">Contact</p>
           <h2>Looking for a technical lead or architect?</h2>
           <p className="mt-6">Send me a short note about the role and I will reply by email.</p>
           <Link href="/contact/" className="btn btn-primary mt-8">

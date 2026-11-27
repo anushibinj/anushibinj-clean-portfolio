@@ -12,7 +12,11 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-bg">
       <div className="container-x flex h-16 items-center justify-between gap-4">
-        <Link href="/" className="font-display font-semibold text-ink" aria-label={`${site.name}, home`}>
+        <Link
+          href="/"
+          className="font-display font-semibold text-ink"
+          aria-label={`${site.name}, home`}
+        >
           Anu Shibin
         </Link>
         <nav aria-label="Main">
