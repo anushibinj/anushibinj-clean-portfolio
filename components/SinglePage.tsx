@@ -8,7 +8,6 @@ import { site, sameAs, yearsOfExperience } from '@/content/site';
 import { projects } from '@/content/projects';
 import { skills } from '@/content/skills';
 import { experience, education, certifications, tenure } from '@/content/experience';
-import { posts } from '@/content/blog';
 import { abs } from '@/lib/seo';
 
 const person = {
@@ -87,7 +86,7 @@ export function SinglePage() {
         </div>
       </section>
 
-      <section className="section bg-subtle">
+      <section id="experience" className="section bg-subtle">
         <div className="container-x max-w-3xl">
           <p className="eyebrow">Experience</p>
           <h2 className="mb-12">{yearsOfExperience}+ Years of Software Engineering Experience</h2>
@@ -111,7 +110,19 @@ export function SinglePage() {
         </div>
       </section>
 
-      <section className="section">
+      <section id="projects" className="section">
+        <div className="container-x">
+          <p className="eyebrow">Projects</p>
+          <h2>Projects</h2>
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
+            {projects.map((p) => (
+              <ProjectCard key={p.slug} p={p} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section bg-subtle">
         <div className="container-x">
           <p className="eyebrow">Skills</p>
           <h2 className="mb-12">Technical skills</h2>
@@ -126,7 +137,7 @@ export function SinglePage() {
         </div>
       </section>
 
-      <section className="section bg-subtle">
+      <section className="section">
         <div className="container-x grid gap-16 md:grid-cols-2">
           <div>
             <p className="eyebrow">Education</p>
@@ -156,39 +167,6 @@ export function SinglePage() {
               ))}
             </ul>
           </div>
-        </div>
-      </section>
-      <section id="projects" className="section bg-subtle">
-        <div className="container-x">
-          <p className="eyebrow">Projects</p>
-          <h2>Projects</h2>
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {projects.map((p) => (
-              <ProjectCard key={p.slug} p={p} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="blog" className="section">
-        <div className="container-x max-w-3xl">
-          <p className="eyebrow">Blog</p>
-          <h2>Blog</h2>
-          <ul className="mt-12 divide-y divide-line border-y border-line">
-            {posts.map((p) => (
-              <li key={p.slug} className="py-8">
-                <time dateTime={p.date} className="text-sm text-muted">
-                  {p.date}
-                </time>
-                <h2 className="mt-1 !text-2xl">
-                  <Link href={`/blog/${p.slug}/`} className="nav-link">
-                    {p.title}
-                  </Link>
-                </h2>
-                <p className="mt-2">{p.description}</p>
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
       <section id="contact" className="section bg-subtle">
