@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { site } from '@/content/site';
+import { ThemeToggle } from './ThemeToggle';
 
 const links = [
   { href: '/about/', label: 'About' },
@@ -30,6 +31,7 @@ export function Header() {
             ))}
           </ul>
         </nav>
+        <ThemeToggle />
       </div>
     </header>
   );
