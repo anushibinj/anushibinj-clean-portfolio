@@ -90,7 +90,7 @@ export function SinglePage() {
       <section className="section bg-subtle">
         <div className="container-x max-w-3xl">
           <p className="eyebrow">Experience</p>
-          <h2 className="mb-12">Career at OpenText</h2>
+          <h2 className="mb-12">10+ Years of Software Engineering Experience</h2>
           <ol className="space-y-12">
             {experience.map((r) => (
               <li key={r.period} className="reveal">
