@@ -78,8 +78,9 @@ export const education = [
   },
 ];
 
-// TODO: replace with real certifications. Placeholders are hidden from search engines' structured data.
 export const certifications = [
-  { name: 'TODO: Certification name', issuer: 'TODO: Issuer', year: 'TODO: Year' },
-  { name: 'TODO: Certification name', issuer: 'TODO: Issuer', year: 'TODO: Year' },
+  { name: 'GenAI Search and Conversation', issuer: 'Google', year: 'Nov 2026' },
+  { name: 'Docker Expert', issuer: 'Edureka', year: 'Apr 2020' },
+  { name: 'Certified ScrumMaster (CSM)', issuer: 'Scrum Alliance', year: 'Oct 2019' },
+  { name: 'Certified Ethical Hacker (CEH)', issuer: 'EC-Council', year: 'Jul 2019' },
 ];
