@@ -17,6 +17,7 @@ export default function Projects() {
         <Breadcrumbs trail={[{ name: 'Projects', path: '/projects/' }]} />
         <p className="eyebrow">Projects</p>
         <h1 className="!text-[clamp(36px,5vw,64px)]">Projects</h1>
+        <h2 className="sr-only">All projects</h2>
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {projects.map((p) => (
             <ProjectCard key={p.slug} p={p} />
