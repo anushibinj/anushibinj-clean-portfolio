@@ -157,7 +157,23 @@ h3 {
     transform 0.2s ease,
     box-shadow 0.2s ease;
 }
-a.card:hover {
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-2);
+  transition: color 0.15s, border-color 0.15s;
+}
+.icon-btn:hover {
+  color: var(--text);
+  border-color: var(--text-2);
+}
+a.card:hover,
+.card.lift:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-hover);
 }
