@@ -27,7 +27,7 @@ All content is in `/content`. You do not need to touch components.
 
 Search for `TODO:` to find placeholders. Projects, certifications and posts marked `placeholder: true` are set to `noindex` and left out of the sitemap. Set it to `false` when the content is real.
 
-**Profile photo:** replace `public/images/profile-placeholder.svg` (or change `photo` in `content/site.ts`). Use a square image, at least 800px.
+**Profile photo:** replace `public/images/anu-shibin-profile-pic.jpeg` (or change `photo` in `content/site.ts`). Use a square image, at least 800px.
 
 **OG image and icons:** `public/og.png` (1200x630), `app/icon.svg`, `app/apple-icon.png`, `public/icon-512.png`. Replace them with your own if you want.
 
