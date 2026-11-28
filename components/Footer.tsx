@@ -5,7 +5,7 @@ import { Github, Linkedin } from './Icons';
 export function Footer() {
   return (
     <footer className="border-t border-line bg-subtle">
-      <div className="container-x py-16 md:py-24">
+      <div className="container-x section">
         <p className="eyebrow">Get in touch</p>
         <a
           href={`mailto:${site.email}`}
