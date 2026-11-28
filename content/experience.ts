@@ -72,13 +72,13 @@ export const education = [
   {
     degree: 'Master of Technology in Software Systems',
     school: 'BITS Pilani',
-    logo: '/images/logos/bits-pilani.svg',
+    logo: '/images/logos/bits-pilani.jpeg',
     year: '2024',
   },
   {
     degree: 'Bachelor of Engineering in Computer Science & Engineering',
     school: 'Anna University',
-    logo: '/images/logos/anna-university.svg',
+    logo: '/images/logos/anna-university.jpeg',
     year: '2017',
   },
 ];
@@ -87,20 +87,20 @@ export const certifications = [
   {
     name: 'GenAI Search and Conversation',
     issuer: 'Google',
-    logo: '/images/logos/google.svg',
+    logo: '/images/logos/google.jpeg',
     year: 'Nov 2026',
   },
-  { name: 'Docker Expert', issuer: 'Edureka', logo: '/images/logos/edureka.svg', year: 'Apr 2020' },
+  { name: 'Docker Expert', issuer: 'Edureka', logo: '/images/logos/edureka.jpeg', year: 'Apr 2020' },
   {
     name: 'Certified ScrumMaster (CSM)',
     issuer: 'Scrum Alliance',
-    logo: '/images/logos/scrum-alliance.svg',
+    logo: '/images/logos/scrum-alliance.jpeg',
     year: 'Oct 2019',
   },
   {
     name: 'Certified Ethical Hacker (CEH)',
     issuer: 'EC-Council',
-    logo: '/images/logos/ec-council.svg',
+    logo: '/images/logos/ec-council.jpeg',
     year: 'Jul 2019',
   },
 ];
