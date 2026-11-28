@@ -11,6 +11,12 @@ import { experience, education, certifications } from '@/content/experience';
 import { posts } from '@/content/blog';
 import { abs } from '@/lib/seo';
 
+// Career start: Oct 2016 (first role in content/experience.ts). Whole years only.
+const careerStart = new Date(2016, 9, 1);
+const now = new Date();
+const yearsOfExperience =
+  now.getFullYear() - careerStart.getFullYear() - (now < new Date(now.getFullYear(), 9, 1) ? 1 : 0);
+
 const person = {
   '@context': 'https://schema.org',
   '@type': 'Person',
@@ -90,7 +96,7 @@ export function SinglePage() {
       <section className="section bg-subtle">
         <div className="container-x max-w-3xl">
           <p className="eyebrow">Experience</p>
-          <h2 className="mb-12">10+ Years of Software Engineering Experience</h2>
+          <h2 className="mb-12">{yearsOfExperience}+ Years of Software Engineering Experience</h2>
           <ol className="space-y-12">
             {experience.map((r) => (
               <li key={r.period} className="reveal">
