@@ -1,5 +1,21 @@
 export type Role = { title: string; company: string; period: string; points: string[] };
 
+// "Jan 2022 – Feb 2024" -> "2 years 1 month"; "Present" counts up to today. Month-level only.
+export function tenure(period: string): string {
+  const [from, to] = period.split(' – ').map((s) => {
+    if (s === 'Present') return new Date();
+    return new Date(`${s} 1`);
+  });
+  const total = (to.getFullYear() - from.getFullYear()) * 12 + to.getMonth() - from.getMonth();
+  const y = Math.floor(total / 12);
+  const m = total % 12;
+  const parts = [
+    y && `${y} year${y > 1 ? 's' : ''}`,
+    m && `${m} month${m > 1 ? 's' : ''}`,
+  ].filter(Boolean);
+  return parts.join(' ') || 'less than a month';
+}
+
 export const experience: Role[] = [
   {
     title: 'Lead Software Engineer',

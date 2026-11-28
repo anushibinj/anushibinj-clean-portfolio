@@ -7,7 +7,7 @@ import { ArrowRight, Github, Linkedin, Mail } from '@/components/Icons';
 import { site, sameAs } from '@/content/site';
 import { projects } from '@/content/projects';
 import { skills } from '@/content/skills';
-import { experience, education, certifications } from '@/content/experience';
+import { experience, education, certifications, tenure } from '@/content/experience';
 import { posts } from '@/content/blog';
 import { abs } from '@/lib/seo';
 
@@ -95,7 +95,7 @@ export function SinglePage() {
             {experience.map((r) => (
               <li key={r.period} className="reveal">
                 <article>
-                  <p className="text-sm text-muted">{r.period}</p>
+                  <p className="text-sm text-muted">{r.period} ({tenure(r.period)})</p>
                   <h3 className="mt-1">
                     {r.title}, {r.company}
                   </h3>
