@@ -24,8 +24,8 @@ export function Footer() {
             <Link href="/projects/" className="nav-link">
               Projects
             </Link>
-            <Link href="/blog/" className="nav-link">
-              Blog
+            <Link href="/experience/" className="nav-link">
+              Experience
             </Link>
             <a href={site.github} aria-label="GitHub profile" className="text-ink">
               <Github />
