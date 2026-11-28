@@ -15,7 +15,7 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/anushibinj',
   github: 'https://github.com/anushibinj',
   // TODO: replace with a real photo (square, at least 800px) and update the file name.
-  photo: '/images/profile-placeholder.svg',
+  photo: '/images/anu-shibin-profile-pic.jpeg',
   keywords: [
     'Anu Shibin Joseph Raj',
     'Anu Shibin',
