@@ -9,10 +9,9 @@ export function tenure(period: string): string {
   const total = (to.getFullYear() - from.getFullYear()) * 12 + to.getMonth() - from.getMonth();
   const y = Math.floor(total / 12);
   const m = total % 12;
-  const parts = [
-    y && `${y} year${y > 1 ? 's' : ''}`,
-    m && `${m} month${m > 1 ? 's' : ''}`,
-  ].filter(Boolean);
+  const parts = [y && `${y} year${y > 1 ? 's' : ''}`, m && `${m} month${m > 1 ? 's' : ''}`].filter(
+    Boolean,
+  );
   return parts.join(' ') || 'less than a month';
 }
 
@@ -70,17 +69,38 @@ export const experience: Role[] = [
 ];
 
 export const education = [
-  { degree: 'Master of Technology in Software Systems', school: 'BITS Pilani', year: '2024' },
+  {
+    degree: 'Master of Technology in Software Systems',
+    school: 'BITS Pilani',
+    logo: '/images/logos/bits-pilani.svg',
+    year: '2024',
+  },
   {
     degree: 'Bachelor of Engineering in Computer Science & Engineering',
     school: 'Anna University',
+    logo: '/images/logos/anna-university.svg',
     year: '2017',
   },
 ];
 
 export const certifications = [
-  { name: 'GenAI Search and Conversation', issuer: 'Google', year: 'Nov 2026' },
-  { name: 'Docker Expert', issuer: 'Edureka', year: 'Apr 2020' },
-  { name: 'Certified ScrumMaster (CSM)', issuer: 'Scrum Alliance', year: 'Oct 2019' },
-  { name: 'Certified Ethical Hacker (CEH)', issuer: 'EC-Council', year: 'Jul 2019' },
+  {
+    name: 'GenAI Search and Conversation',
+    issuer: 'Google',
+    logo: '/images/logos/google.svg',
+    year: 'Nov 2026',
+  },
+  { name: 'Docker Expert', issuer: 'Edureka', logo: '/images/logos/edureka.svg', year: 'Apr 2020' },
+  {
+    name: 'Certified ScrumMaster (CSM)',
+    issuer: 'Scrum Alliance',
+    logo: '/images/logos/scrum-alliance.svg',
+    year: 'Oct 2019',
+  },
+  {
+    name: 'Certified Ethical Hacker (CEH)',
+    issuer: 'EC-Council',
+    logo: '/images/logos/ec-council.svg',
+    year: 'Jul 2019',
+  },
 ];
