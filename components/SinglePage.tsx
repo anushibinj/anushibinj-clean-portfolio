@@ -94,7 +94,9 @@ export function SinglePage() {
             {experience.map((r) => (
               <li key={r.period} className="reveal">
                 <article>
-                  <p className="text-sm text-muted">{r.period} ({tenure(r.period)})</p>
+                  <p className="text-sm text-muted">
+                    {r.period} ({tenure(r.period)})
+                  </p>
                   <h3 className="mt-1">
                     {r.title}, {r.company}
                   </h3>
@@ -144,11 +146,23 @@ export function SinglePage() {
             <h2 className="mb-8">Education</h2>
             <ul className="space-y-6">
               {education.map((e) => (
-                <li key={e.degree}>
-                  <h3>{e.degree}</h3>
-                  <p>
-                    {e.school}, {e.year}
-                  </p>
+                <li key={e.degree} className="flex items-center gap-4">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={e.logo}
+                    alt=""
+                    width={48}
+                    height={48}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-12 w-12 shrink-0 rounded-full border border-black/10 bg-subtle object-cover"
+                  />
+                  <div>
+                    <h3>{e.degree}</h3>
+                    <p>
+                      {e.school}, {e.year}
+                    </p>
+                  </div>
                 </li>
               ))}
             </ul>
@@ -158,11 +172,23 @@ export function SinglePage() {
             <h2 className="mb-8">Certifications</h2>
             <ul className="space-y-6">
               {certifications.map((c, i) => (
-                <li key={i}>
-                  <h3>{c.name}</h3>
-                  <p>
-                    {c.issuer}, {c.year}
-                  </p>
+                <li key={i} className="flex items-center gap-4">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={c.logo}
+                    alt=""
+                    width={48}
+                    height={48}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-12 w-12 shrink-0 rounded-full border border-black/10 bg-subtle object-cover"
+                  />
+                  <div>
+                    <h3>{c.name}</h3>
+                    <p>
+                      {c.issuer}, {c.year}
+                    </p>
+                  </div>
                 </li>
               ))}
             </ul>
