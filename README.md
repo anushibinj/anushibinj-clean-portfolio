@@ -24,7 +24,6 @@ All content is in `/content`. You do not need to touch components.
 | `content/experience.ts` | Jobs, education, certifications |
 | `content/skills.ts` | Skill groups and the featured skills on the home page |
 | `content/projects.ts` | Projects. One detail page per entry |
-| `content/blog.ts` | Blog posts. Each string in `body` is one paragraph |
 
 Search for `TODO:` to find placeholders. Projects, certifications and posts marked `placeholder: true` are set to `noindex` and left out of the sitemap. Set it to `false` when the content is real.
 
