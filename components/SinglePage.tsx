@@ -4,18 +4,12 @@ import { JsonLd } from '@/components/JsonLd';
 import { ProjectCard } from '@/components/ProjectCard';
 import { ScrollRouter } from '@/components/ScrollRouter';
 import { ArrowRight, Github, Linkedin, Mail } from '@/components/Icons';
-import { site, sameAs } from '@/content/site';
+import { site, sameAs, yearsOfExperience } from '@/content/site';
 import { projects } from '@/content/projects';
 import { skills } from '@/content/skills';
 import { experience, education, certifications } from '@/content/experience';
 import { posts } from '@/content/blog';
 import { abs } from '@/lib/seo';
-
-// Career start: Oct 2016 (first role in content/experience.ts). Whole years only.
-const careerStart = new Date(2016, 9, 1);
-const now = new Date();
-const yearsOfExperience =
-  now.getFullYear() - careerStart.getFullYear() - (now < new Date(now.getFullYear(), 9, 1) ? 1 : 0);
 
 const person = {
   '@context': 'https://schema.org',
