@@ -104,11 +104,11 @@ h3 {
 }
 .section {
   scroll-margin-top: 64px;
-  padding: 64px 0;
+  padding-block: 64px;
 }
 @media (min-width: 768px) {
   .section {
-    padding: 112px 0;
+    padding-block: 112px;
   }
 }
 .eyebrow {
